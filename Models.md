@@ -12,3 +12,5 @@ Extra data can be provided in the file's header if the file is of text format (C
 
 * Spectroscopy: observer's name, facility name, observation time
 * Photometry: observer's name, facility name
+
+Extra data can be processed using the **ObservationDatapointExtraData** class in **bhtom2.utils** package.
