@@ -40,7 +40,9 @@ The update_gaia_lc call updates also the sun separation.
 The schema is passed as a multiindex table, where the first level column is just the target name. Example:
 
 > Gaia21een
+
 > #Date JD(TCB) averagemag
+
 > ...
 
 Therefore to get rid of the multiindex, target name is substituted with an empty line when parsing the result of request.
