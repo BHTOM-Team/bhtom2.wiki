@@ -15,4 +15,4 @@ Added fields:
 - **facility**: the name of the observatory/telescope that was used to obtain the datum
 
 Added constraints:
-- unique (**target**, **data_type**, **mjd**): in principle, value and filter should also be considered, but these values may vary for different datatypes, so additional fields weren't added and the JSON value format was left. It is very unlikely that the exact same MJD would occur for several measurements, even for a series of measurements in different filters.
+- unique (**target**, **data_type**, **mjd**, **timestamp**): in principle, value and filter should also be considered, but these values may vary for different datatypes, so additional fields weren't added and the JSON value format was left. It is very unlikely that the exact same MJD would occur for several measurements, even for a series of measurements in different filters.
