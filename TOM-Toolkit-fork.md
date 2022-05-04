@@ -4,7 +4,7 @@ The changes are meant to be minimal, just the ones that would be much harder to 
 
 # Structure
 
-All modules are renamed from tom_ to bhtom_. 
+All modules are renamed from tom_ to bhtom_. Keep that in mind especially when overriding templates!
 
 You might notice that tomtoolkit is in the requirements nevertheless -- this is for other modules such as tom_registration.
 
