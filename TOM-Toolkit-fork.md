@@ -2,6 +2,12 @@ The TOM toolkit (https://github.com/maja-jablonska/bhtom_base) has been forked i
 
 The changes are meant to be minimal, just the ones that would be much harder to implement in the BHTOM app without the tom_base modification (e.g. adding fields to the ReducedDatum model).
 
+# Structure
+
+All modules are renamed from tom_ to bhtom_. 
+
+You might notice that tomtoolkit is in the requirements nevertheless -- this is for other modules such as tom_registration.
+
 # Modified models
 
 ## tom_dataproducts
