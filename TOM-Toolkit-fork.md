@@ -19,6 +19,10 @@ Added fields:
 - **mjd**: timestamp, but in MJD -- to reduce the timestamp conversions, as MJD is more commonly used. Defaults to the current datetime, like the timestamp field.
 - **observer**: the name of the observer (doesn't have to be the BHTOM user! This is also the names stored in surveys such as AAVSO, or name of the observer for whom someone else is uploading the data)
 - **facility**: the name of the observatory/telescope that was used to obtain the datum
+- **value**: value of the datum. Earlier that was stored in a JSON field, but it was moved to introduce a uniqueness constraint and access this information faster (without the necessity to parse the JSON each time). It can be magnitude, flux, maglimit (in case of non-detections) etc.
+- **error**: Error of the value.
+- **filter**: band for the photometry, but also wavelength for spectroscopy -- this name is not perfectly universal, but use it as an indicator of measurement range. This can be empty in case of specific measurements.
+- **extra_data**: a dict of extra information, e.g. flux unit
 
 Added constraints:
-- unique (**target**, **data_type**, **mjd**, **timestamp**): in principle, value and filter should also be considered, but these values may vary for different datatypes, so additional fields weren't added and the JSON value format was left. It is very unlikely that the exact same MJD would occur for several measurements, even for a series of measurements in different filters.
+- unique (**target**, **data_type**, **mjd**, **value**, **filter**)
