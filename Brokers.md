@@ -35,6 +35,6 @@ Uses WSDB table, sqllinear=("select s.mjd,s.mag,s.magerr FROM lineardb.sources a
 
 URL for fetching AAVSO data is set in settings.py: AAVSO_API_PATH: str = 'https://www.aavso.org/vsx/index.php'
 
-The broker requires AAVSO name alias set to get the data.
+AAVSO name is set as a TargetExtra tag at target create with aavso_name = name by default. Later can be changed. 
 
 # 
