@@ -4,7 +4,7 @@ Documentation of external archival data brokers
 
 # NEOWISE Broker
 
-# FIRST
+# FIRST (Radio)
 (by LW)
 
 Reads WSDB table: 
