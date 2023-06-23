@@ -37,4 +37,8 @@ URL for fetching AAVSO data is set in settings.py: AAVSO_API_PATH: str = 'https:
 
 AAVSO name is set as a TargetExtra tag at target create with aavso_name = name by default. Later can be changed. 
 
-# 
+# CPCS
+
+# ASASSN (ASAS-SN)
+Skypatrol direct link, generated previously is needed, e.g. https://asas-sn.osu.edu/sky-patrol/coordinate/9078bdcd-86ee-4029-8b7d-b7563ed5d740
+We use the ugly address as the name.
