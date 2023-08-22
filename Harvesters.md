@@ -54,3 +54,5 @@ Therefore to get rid of the multiindex, target name is substituted with an empty
 | averagemag  | 18.91               |
 
 'averagemag' can have non-numeric values (e.g. 'NaN', 'untrusted')- non-numeric values should be removed.
+
+# OGLE EWS Harvester
