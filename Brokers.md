@@ -54,4 +54,4 @@ for variable star https://asas-sn.osu.edu/variables/448970 it is going to be htt
 # ATLAS
 (added Aug.2023 by LW)
 Webpage: https://fallingstar-data.com/forcedphot/
-There is API, but it only returns differential photometry. So far then, we can request full (non-subtracted) photometry using their New Request form here: https://fallingstar-data.com/forcedphot/queue/, marking **Use reduced (input) instead of difference images.**
+There is API, but it only returns differential photometry. So far then, we can request full (non-subtracted) photometry using their New Request form here: https://fallingstar-data.com/forcedphot/queue/, marking **Use reduced (input) instead of difference images.**. Under ATLAS name the user should put the entire link to the photometry, e.g. https://fallingstar-data.com/forcedphot/static/results/job664347.txt
