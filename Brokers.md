@@ -1,10 +1,13 @@
 Documentation of external archival data brokers
 
 # Gaia Alerts
+Webpage: https://gsaweb.ast.cam.ac.uk/alerts
 
 # Gaia DR3 lightcurves
+Oficial Gaia DR3 data release. Limited to selected sources only.
 
 # NEOWISE and ALLWISE
+ALLWISE is an archival MID-IR WISE data, while NEOWISE is a new on-going scanning mission, providing data every 6 months for targets from all-over the sky
 
 # CRTS (Catalina)
 
@@ -45,13 +48,14 @@ AAVSO name is set as a TargetExtra tag at target create with aavso_name = name b
 
 # CPCS
 
-CPCS DB is used as a broker only. Note the datapoints from CPCS will have reversed convention for labelling the filters, e.g. i(GaiaSP). 
+CPCS DB is used as a broker only. 
 
 # ASASSN (ASAS-SN)
-As of Aug.2023 there are three sources of ASASSN photometry: variable star catalogue, pre-computed photometry and photometry on request (most fresh data). Because of that, the ASASSN Name for a Target has to be the full path to the URL with the object. First, the user has to manually identify the object in ASASSN SkyPatrol db by entering coordinates (https://asas-sn.osu.edu/), then select one of the three paths there, one the webpage with the object and copy its URL as the ASASSN name, for example, https://asas-sn.osu.edu/photometry/31a0bd00-3b2c-541b-9bb6-1a3bf050da34. The only exception is for variable, where for the name the user has to copy the link to the CSV file, e.g. 
+As of 2023, there are three sources of ASASSN photometry: variable star catalogue, pre-computed photometry and photometry on request (most fresh data). Because of that, the ASASSN URL for a Target has to be the full path to the URL with the object. First, the user has to manually identify the object in ASASSN SkyPatrol db by entering coordinates (https://asas-sn.osu.edu/), then select one of the three paths there, one the webpage with the object and copy its URL as the ASASSN url, for example, https://asas-sn.osu.edu/photometry/31a0bd00-3b2c-541b-9bb6-1a3bf050da34. The only exception is for variable, where for the name the user has to copy the link to the CSV file, e.g. 
 for variable star https://asas-sn.osu.edu/variables/448970 it is going to be https://asas-sn.osu.edu/photometry/31a0bd00-3b2c-541b-9bb6-1a3bf050da34.csv.
+For the ASASSN name one can use either the name found in ASASSN archive, or a generic ASASSN+Ra+Dec name.
 
 # ATLAS
-(added Aug.2023 by LW)
 Webpage: https://fallingstar-data.com/forcedphot/
+
 There is API, but it only returns differential photometry. So far then, we can request full (non-subtracted) photometry using their New Request form here: https://fallingstar-data.com/forcedphot/queue/, marking **Use reduced (input) instead of difference images.**. Under ATLAS name the user should put the entire link to the photometry, e.g. https://fallingstar-data.com/forcedphot/static/results/job664347.txt
